@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Starbucks Landing</title>
+
+  <!-- Fonte Google -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- CONTAINER GERAL -->
+  <div class="container">
+
+    <!-- HEADER -->
+    <header class="topo">
+      <img src="img/logo.png" alt="Logo Starbucks" class="logo" />
+
+      <nav class="menu-topo">
+        <a href="#">Home</a>
+        <a href="#">What's New</a>
+        <a href="#">Menu</a>
+        <a href="#">Contact</a>
+      </nav>
+    </header>
+
+    <!-- CONTEÚDO PRINCIPAL (HERO) -->
+    <main class="hero">
+
+      <!-- TEXTO ESQUERDA -->
+      <section class="hero-texto">
+        <h1>It's not just<br />Coffee</h1>
+        <h2 class="hero-texto_destaque">It's Starbucks</h2>
+        <p>
+          Lorem ipsum dolor sit amet, consectetur adipisicing elit, sed do
+          eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim
+          ad minim veniam, quis nostrud exercitation ullamco.
+        </p>
+        <a href="#" class="btn-primary">Learn More</a>
+      </section>
+
+      <!-- IMAGEM DIREITA -->
+      <section class="hero-imagem">
+
+        <!-- FUNDO VERDE -->
+        <div class="hero-fundo" id="hero-fundo"></div>
+
+        <!-- COPÃO PRINCIPAL QUE MUDA NO CLIQUE -->
+        <img
+          src="img/img1.png"
+          alt="Bebida Starbucks"
+          class="copo-principal"
+          id="copo-principal"
+        />
+      </section>
+    </main>
+
+    <!-- COPINHOS SELEÇÃO (CENTRO EMBAIXO) -->
+    <div class="hero-copinhos">
+      <img src="img/thumb1.png" alt="Drink 1" class="thumb ativo" data-img="img/img1.png" data-color="#00754a" />
+      <img src="img/thumb2.png" alt="Drink 2" class="thumb" data-img="img/img2.png" data-color="#f28cb1" />
+      <img src="img/thumb3.png" alt="Drink 3" class="thumb" data-img="img/img3.png" data-color="#ff4f93" />
+    </div>
+
+    <!-- REDES SOCIAIS DIREITA -->
+    <ul class="social">
+    
+    </ul>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+      <p>© 2025 Starbucks Landing · Feito por <span>Joan P.</span></p>
+    </footer>
+
+  </div>
+
+  <!-- JAVASCRIPT -->
+  <script src="scripts.js"></script>
+
+</body>
+</html>
